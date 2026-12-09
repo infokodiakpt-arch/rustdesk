@@ -1,0 +1,12 @@
+{
+  "kodiak": {
+    "name": "KodiakSuporte",
+    "server": "rustdesk.kodiak.pt",
+    "key": "vSoKFvSSTr1F7KOn8QctWTh9JVBdyFXKOVQvkL7gpsQ="
+  },
+  "weddt": {
+    "name": "WeddtSuporteRemoto",
+    "server": "rustdesk.kodiak.pt",
+    "key": "vSoKFvSSTr1F7KOn8QctWTh9JVBdyFXKOVQvkL7gpsQ="
+  }
+}
